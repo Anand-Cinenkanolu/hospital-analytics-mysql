@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+  <title id="title">Hospital Analytics</title>
+  <desc id="desc">Healthcare data analytics banner with database and trend motifs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1728"/>
+      <stop offset="1" stop-color="#142E43"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#A8C5D8" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="440" rx="22" fill="url(#bg)"/>
+  <rect width="1600" height="440" rx="22" fill="url(#grid)"/>
+  <circle cx="1395" cy="95" r="210" fill="#2DD4BF" opacity=".055"/>
+  <circle cx="1300" cy="395" r="250" fill="#60A5FA" opacity=".06"/>
+  <rect x="92" y="92" width="8" height="252" rx="4" fill="url(#accent)"/>
+  <text x="142" y="174" fill="#8EE8DC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="5">HEALTHCARE DATA ANALYTICS</text>
+  <text x="138" y="254" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="68" font-weight="750" letter-spacing="1">HOSPITAL ANALYTICS</text>
+  <text x="142" y="309" fill="#B9C9D8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="29">Patient encounters · Costs &amp; coverage · Readmissions</text>
+  <rect x="142" y="353" width="164" height="42" rx="21" fill="#153F4D" stroke="#2DD4BF" stroke-opacity=".7"/>
+  <text x="224" y="381" text-anchor="middle" fill="#A7F3E8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">MYSQL PROJECT</text>
+  <g transform="translate(1160 105)" opacity=".95">
+    <rect x="80" y="8" width="190" height="72" rx="36" fill="#173E53" stroke="#57CFC2" stroke-width="3"/>
+    <path d="M80 44v160c0 20 43 36 95 36s95-16 95-36V44" fill="#173E53" stroke="#57CFC2" stroke-width="3"/>
+    <ellipse cx="175" cy="44" rx="95" ry="36" fill="#1C5262" stroke="#57CFC2" stroke-width="3"/>
+    <path d="M80 108c0 20 43 36 95 36s95-16 95-36M80 169c0 20 43 36 95 36s95-16 95-36" fill="none" stroke="#57CFC2" stroke-width="2" opacity=".8"/>
+    <path d="M18 255L73 218l48 18 56-55 47 18 62-85 48 20" fill="none" stroke="#60A5FA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M18 255L73 218l48 18 56-55 47 18 62-85 48 20v106H18Z" fill="#60A5FA" opacity=".10"/>
+    <g fill="#9ADFD7">
+      <circle cx="73" cy="218" r="7"/><circle cx="121" cy="236" r="7"/><circle cx="177" cy="181" r="7"/><circle cx="224" cy="199" r="7"/><circle cx="286" cy="114" r="7"/>
+    </g>
+  </g>
+  <text x="1450" y="405" text-anchor="end" fill="#9EB2C4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">SQL · Healthcare · Time Series</text>
+</svg>
