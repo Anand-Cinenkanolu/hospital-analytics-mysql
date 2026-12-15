@@ -269,32 +269,26 @@ The raw patient-level CSVs and full database dump are intentionally not included
 
 ---
 
-## Project Credits & References
-
-- **Guided project:** [Hospital Analytics — Maven Analytics](https://mavenanalytics.io/guided-projects/hospital-analytics)
-- **Instructor:** Alice Zhao
-- **Synthetic health record reference:** Walonoski, J., Kramer, M., Nichols, J., Quina, A., Moesel, C., Hall, D., Duffett, C., Dube, K., Gallagher, T., & McLachlan, S. (2018). *Synthea: An approach, method, and software mechanism for generating synthetic patients and the synthetic electronic health care record.* Journal of the American Medical Informatics Association, 25(3), 230–238. [https://doi.org/10.1093/jamia/ocx079](https://doi.org/10.1093/jamia/ocx079)
-
 ---
 
 ## About Me
 
 **Anand Cinenkanolu**  
-Aspiring Data Analyst | Power BI & SQL | Microsoft Certified: Power BI Data Analyst Associate (PL-300) | Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)
+Data Analyst | Power BI & SQL | Microsoft Certified: Power BI Data Analyst Associate (PL-300) | Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)
 
 I enjoy using data to understand business problems, identify patterns, and communicate findings clearly. This project reflects my continued work in SQL-based analysis and practical business problem-solving.
 
 <div align="center">
   <a href="https://codebasics.io/portfolio/Anand-Cinenkanolu">Portfolio</a>
   &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/anand-cinenkanolu/">LinkedIn</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/YOUR-GITHUB-USERNAME">GitHub</a>
+  <a href="https://github.com/Anand-Cinenkanolu">GitHub</a>
   &nbsp; · &nbsp;
-  <a href="mailto:YOUR-EMAIL@example.com">Email</a>
+  <a href="mailto:anandcinenkanolu@gmail.com">Email</a>
 </div>
 
-> **Before publishing:** Replace the LinkedIn, GitHub, and email placeholders with your real profile links and professional email address.
+
 
 ---
 
